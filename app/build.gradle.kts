@@ -77,4 +77,6 @@ dependencies {
     implementation("org.jetbrains.kotlinx:kotlinx-serialization-json:1.7.3")
     implementation(libs.retrofit)
     implementation(libs.converter.gson)
+    implementation(platform("androidx.compose:compose-bom:2026.09.00"))
+
 }

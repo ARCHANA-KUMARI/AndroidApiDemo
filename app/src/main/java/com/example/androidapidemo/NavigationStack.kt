@@ -29,6 +29,16 @@ fun NavigationStack(
         composable<Detail> { entry ->
             DetailScreen(text = entry.toRoute<Detail>().text)
         }
+
+        composable<HorizontalPagerScreen> {
+                entry ->
+            HorizontalPagerScreen(
+               // onNavigateBack = {
+                    // navController.navigateUp()
+                //}
+            )
+
+        }
     }
 }
 

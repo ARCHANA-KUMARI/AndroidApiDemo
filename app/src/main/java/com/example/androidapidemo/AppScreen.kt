@@ -46,7 +46,7 @@ fun MainScreen(
 
 @Composable
 fun DetailScreen(
-    text: String,
+    text: String = "",
     modifier: Modifier = Modifier,
 ) {
     Column(

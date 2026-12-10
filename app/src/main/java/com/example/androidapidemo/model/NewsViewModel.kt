@@ -36,7 +36,7 @@ class NewsViewModel(
             try {
 
                 val articles = repository.getTopHeadlines(
-                    country = "in",
+                    country = "us",
                     apiKey = apiKey
                 )
 
